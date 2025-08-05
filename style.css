@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background: #fdf6e3;
+}
+
+/* الناف بار */
+nav.navi {
+  background-color: #cfcfa5;
+  padding: 10px 20px;
+  height: 80px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  width: 90px;
+}
+
+.links ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.links ul li a {
+  text-decoration: none;
+  color: #2e2c2c;
+  font-size: 18px;
+}
+
+.social a {
+  color: black;
+  margin-left: 10px;
+}
+
+/* البانر */
+.banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* المحتوى الرئيسي */
+.main-content {
+  display: flex;
+  align-items: flex-start;
+  margin: 30px;
+}
+btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background-color: #8b6f47;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+.btn:hover {
+  background-color: #6d5435;
+}
+
+
+/* السايد بار */
+.sidebar {
+  width: 220px;
+  background: #f4f4f4;
+  padding: 20px;
+  margin-right: 20px;
+  height: 100%;
+}
+
+.sidebar h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+.sidebar ul li a:hover {
+  color: #8b6f47;
+  font-weight: bold;
+}
+  
+
+/* المنتجات */
+.products-section {
+  flex: 1;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.product-card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.product-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* سكشن المميزات */
+features-section {
+  background-color: #f9f9f9;
+  padding: 70px 20px;
+}
+
+.features-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px;
+  text-align: center;
+}
+
+.feature-item img {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 20px;
+}
+
+.feature-item h3 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.feature-item p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+

@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: #fdfdfd;
+  direction: rtl;
+  line-height: 1.5;
+}
+
+.page-container {
+  display: flex;
+  max-width: 1100px;
+  margin: 20px auto;
+  gap: 20px;
+  padding: 15px;
+}
+
+/* صورة المنتج */
+.product-image {
+  flex: 1;
+  text-align: center;
+}
+
+.product-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* تفاصيل المنتج */
+.details-section {
+  flex: 2;
+  background: #fff;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.details-section .title {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.rating {
+  color: #ffa000;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #d32f2f;
+  margin-bottom: 15px;
+}
+
+.delivery {
+  background: #f9f9f9;
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.store {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.store a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.offers {
+  background: #fff9e6;
+  border: 1px solid #ffe082;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 13px;
+}
+
+.offers b {
+  color: #d32f2f;
+}
+
+.colors {
+  margin-bottom: 15px;
+}
+
+.colors p {
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.colors .color {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+}
+
+.colors .red { background: red; }
+.colors .green { background: green; }
+.colors .gold { background: gold; }
+.colors .black { background: black; }
+
+/* الأزرار */
+.actions {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.actions a {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 14px;
+  color: #fff;
+}
+
+.actions .cart-btn {
+  background: #f4c430;
+  color: #000;
+}
+
+.actions .buy-btn {
+  background: #d32f2f;
+}
+
+/* الوصف */
+.description {
+  margin-top: 20px;
+}
+
+.description h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.description ul {
+  list-style: disc;
+  padding-right: 20px;
+  font-size: 13px;
+}
+
+/* المواصفات */
+.specs {
+  margin-top: 20px;
+}
+
+.specs h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.specs table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.specs td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+/* زر العودة */
+.back-home {
+  margin-top: 15px;
+}
+
+.back-home a {
+  font-size: 14px;
+  color: #0066cc;
+  text-decoration: none;
+}

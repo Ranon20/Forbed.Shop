@@ -1,0 +1,379 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+nav{
+    width: 100%;
+    height: 70px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+   position:fixed;
+    background-color: white;
+}
+.connavf{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+    padding:10px;
+    margin: 20px;
+}
+.leftface{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+}
+.leftface img{
+    width: 50px;
+    border-radius: 50%;
+}
+.leftface i{
+    color: black;
+    padding: 10px;
+    font-size: 20px;
+}
+.leftface i:hover{
+    color: rgb(173, 182, 182);
+}    
+.centerface{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+.centerface i{
+    color:black;
+    font-size: 25px;
+}
+.centerface i:hover{
+    background-color: rgb(226, 223, 223);
+    border-radius: 30%;
+}
+.rightface{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.rightface i{
+    font-size: 40px;
+    color: rgb(16, 90, 210);
+}
+.rightface input{
+    border-radius: 40px;
+    width: 250px;
+    direction: rtl;
+    padding: 10px;
+    border: none;
+    outline: none;
+    background-color: rgb(242, 243, 245);
+    font-size: large;
+}
+.sec1{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px;
+    
+    direction: ltr;
+}
+.con1{
+    width: 98%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.img1{
+   
+}
+.img2{
+    position: absolute;
+    right: 200px;
+    bottom: 190px;
+    top: 480px;
+}
+.info{
+    display: flex;
+    direction: rtl;
+    gap: 500px;
+}
+.info2{
+  display: flex;
+  gap: 10px;
+}
+.info2 button{
+    width: 80px;
+    height: 30px;
+    border-radius: 10px;
+    border-style: none;
+    font-size: 16px;
+    padding: 5px;
+}
+.info2 button:hover{
+    background-color: rgb(209, 214, 218);
+}
+.info2 .message{
+    background-color: rgb(32, 120, 227);
+    color: white;
+}
+.link1{
+    display: flex;
+    direction: rtl;
+    gap: 20px;
+    text-align: right;
+}
+.link1 button{
+    border-style: none;
+    width: 100px;
+    height: 40px;
+    font-size: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+.link1 a{
+    color: black;
+    text-decoration: none;
+    
+}
+.link1 button:hover{
+    background-color: rgb(223, 228, 232);
+    padding: 5px;
+    border-bottom: solid;
+    border-color: blue;
+}
+.sec2{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: rgb(227, 229, 232);
+}
+.con2{
+    width: 90%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+.con2 div{
+    width: 50%;
+    direction: rtl;
+    border-radius: 20px;
+    padding: 20px;
+}
+.con2 .rightsec2{
+   flex-shrink: 0;
+   height: 100%;
+   position: sticky;
+   bottom: 100px;
+}
+.con2 .leftsec2{
+    flex: 1;
+    overflow-y: auto;
+
+}
+
+.con2 div div{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    padding-top: 8px;
+    background-color: white;
+}
+.right1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.right2{
+   display: flex;
+   
+}
+.right2 ul li{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 90px;
+    margin: 10px;
+}
+.conright2{
+    width: 100%;
+}
+.cnr2{
+    width: 95%;
+}
+.firstcnr2{
+    display: flex;
+    gap: 10px;
+}
+.secondcnr2{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px; 
+}
+.secondcnr2 img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.containerimg{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    background-color: rgb(241, 231, 231);
+    padding: 50px;
+}
+.conimg{
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.conimg img{
+    width: 200px;
+    height: auto;
+    border-radius: 5px;
+}
+.videos{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    border-radius: 5px;
+    background-color: rgb(228, 233, 236);
+}
+.convideo{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: white;
+    gap: 10px;
+}
+.convideo .div{
+    width: 15%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.reals{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    border-radius: 10px;
+    background-color: rgb(227, 227, 227);
+}
+.conreals{
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    direction: rtl;
+}
+.conreals iframe{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 300px;
+    border-radius: 10px;
+}
+.abouts{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+    border-radius: 20px;
+    background-color: rgb(217, 217, 218);
+}
+.conabout{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: white;
+}
+.post-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  max-width: 600px;
+  margin: 30px auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-direction: row;
+}
+.post-header img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #ccc;
+  flex-shrink: 0;
+}
+
+.post-info h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.post-info p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #777;
+}
+
+.post-body p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.post-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.post-images img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 8px;
+}

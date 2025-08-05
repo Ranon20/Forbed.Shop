@@ -1,0 +1,99 @@
+/* خلفية أساسية */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fdfcf9;
+  color: #333;
+}
+
+/* عنوان الصفحة */
+.page-title {
+  text-align: center;
+  font-size: 30px;
+  margin: 25px 0;
+  color: #8b6f47;
+  font-weight: bold;
+}
+
+/* الحاوية */
+.container {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* شبكة المنتجات */
+.products {
+  width: 100%;
+  max-width: 900px;
+}
+
+/* كارت المنتج */
+.product {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: right;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.product img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 6px;
+}
+.product:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.product p {
+  margin: 8px 0;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* السعر الحالي */
+.price-now {
+  color: red;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* الأزرار */
+.buttons {
+  text-align: center;
+  margin-top: 20px;
+}
+.btn {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 20px;
+  background-color: #8b6f47;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  font-size: 15px;
+}
+.btn:hover {
+  background-color: #6d5435;
+}
+
+/* تجاوب */
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 24px;
+  }
+  .product p {
+    font-size: 14px;
+  }
+  .btn {
+    font-size: 13px;
+    padding: 8px 15px;
+  }
+}

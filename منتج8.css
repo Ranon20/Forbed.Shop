@@ -1,0 +1,235 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Tahoma", sans-serif;
+  background-color: #fdfdfd;
+  line-height: 1.6;
+  direction: rtl;
+}
+
+.page-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 30px auto;
+  gap: 30px;
+  padding: 20px;
+}
+
+/* صورة المنتج */
+.product-image {
+  flex: 1;
+  text-align: center;
+}
+
+.product-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* تفاصيل المنتج */
+.details-section {
+  flex: 2;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.details-section .title {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.rating {
+  color: #ff9800;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.rating span {
+  color: #555;
+  font-size: 14px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #d32f2f;
+  margin-bottom: 20px;
+}
+
+.price span {
+  color: #000;
+}
+
+.delivery {
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.store {
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.store a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.store a:hover {
+  text-decoration: underline;
+}
+
+/* عروض */
+.offers {
+  background: #fff9e6;
+  border: 1px solid #ffe082;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #444;
+}
+
+.offers b {
+  color: #d32f2f;
+}
+
+/* الألوان */
+.colors {
+  margin-bottom: 20px;
+}
+
+.colors p {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.colors .color {
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  margin-left: 10px;
+  border: 2px solid #ddd;
+  cursor: pointer;
+}
+
+.colors .pink { background: pink; }
+.colors .beige { background: beige; }
+.colors .gray { background: gray; }
+
+/* الأزرار */
+.actions {
+  margin: 20px 0;
+  display: flex;
+  gap: 15px;
+}
+
+.actions a {
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.actions .cart-btn {
+  background: #f4c430;
+  color: #000;
+}
+
+.actions .cart-btn:hover {
+  background: #ddb300;
+}
+
+.actions .buy-btn {
+  background: #d32f2f;
+}
+
+.actions .buy-btn:hover {
+  background: #a32020;
+}
+
+/* الوصف */
+.description {
+  margin-top: 30px;
+}
+
+.description h3 {
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 18px;
+}
+
+.description ul {
+  list-style: disc;
+  padding-right: 20px;
+  color: #555;
+}
+
+/* المواصفات */
+.specs {
+  margin-top: 30px;
+}
+
+.specs h3 {
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 18px;
+}
+
+.specs table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.specs td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.specs td:first-child {
+  background: #f9f9f9;
+  font-weight: bold;
+}
+
+/* زر العودة */
+.back-home {
+  margin-top: 20px;
+}
+
+.back-home a {
+  color: #0066cc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-home a:hover {
+  text-decoration: underline;
+}
+
+/* ريسبونسيف */
+@media (max-width: 768px) {
+  .page-container {
+    flex-direction: column;
+  }
+}

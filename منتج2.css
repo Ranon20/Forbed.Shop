@@ -1,0 +1,175 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: beige;
+  direction: rtl;
+}
+
+.page-container {
+  display: flex;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.product-image img {
+  width: 400px;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.product-image img:hover {
+  transform: scale(1.05);
+}
+
+.details-section {
+  flex: 1;
+}
+
+.title {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.rating {
+  color: gold;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.rating span {
+  color: #555;
+  font-size: 14px;
+}
+
+.price {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.price span {
+  color: green;
+  font-weight: bold;
+}
+
+.delivery {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.store {
+  margin-bottom: 15px;
+}
+
+.store a {
+  color: #0073e6;
+  text-decoration: none;
+}
+
+.offers {
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.colors p {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.color {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  margin: 0 5px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.color:hover {
+  transform: scale(1.1);
+}
+
+.color.white { background: white; border: 1px solid #999; }
+.color.blue { background: blue; }
+.color.red { background: red; }
+.color.green { background: green; }
+.color.gray { background: gray; }
+
+
+
+.actions {
+  margin: 20px 0;
+}
+
+.cart-btn, .buy-btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-left: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cart-btn {
+  background: #ddd;
+  color: #000;
+}
+
+.cart-btn:hover {
+  background: #ccc;
+}
+
+.buy-btn {
+  background: #f90;
+  color: #fff;
+}
+
+.buy-btn:hover {
+  background: #e68a00;
+}
+
+.description {
+  margin-top: 20px;
+}
+
+.description h3 {
+  margin-bottom: 10px;
+}
+
+.description ul {
+  margin: 0;
+  padding: 0;
+  list-style: inside;
+  line-height: 1.6;
+}
+
+.specs {
+  margin-top: 20px;
+}
+
+.specs h3 {
+  margin-bottom: 10px;
+}
+
+.specs table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.specs table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
